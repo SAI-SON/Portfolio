@@ -4,7 +4,7 @@ A modern personal portfolio built with React and Vite, featuring smooth animatio
 
 ## Live Website
 
-https://saison02.tech/
+- Netlify Demo (About Me / Portfolio): https://potfolio-saison.netlify.app/
 
 ## Features
 
@@ -75,7 +75,7 @@ npm run dev
 ## Contact
 
 - Email: saisonavm1997@gmail.com
-- Phone: +91 9182736455
+- Phone: +91 9345561179
 - GitHub: https://github.com/SAI-SON
 - LinkedIn: https://www.linkedin.com/in/sai-son-5a0aa6294
 

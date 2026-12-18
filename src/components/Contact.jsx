@@ -59,7 +59,7 @@ const Contact = () => {
 
     const contactInfo = [
         { icon: Mail, text: 'saisonavm1997@gmail.com', label: 'Email', href: 'mailto:saisonavm1997@gmail.com' },
-        { icon: Phone, text: '+91 9182736455', label: 'Phone', href: 'tel:+919182736455' },
+        { icon: Phone, text: '+91 9345561179', label: 'Phone', href: 'tel:+919345561179' },
         { icon: MapPin, text: 'Erode, Tamil Nadu', label: 'Location' }
     ];
 
